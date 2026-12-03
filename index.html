@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pousada Sonho Mineiro | Tiradentes, Minas Gerais</title>
+<meta name="description" content="Pousada Sonho Mineiro em Tiradentes, Minas Gerais: 8 quartos com vista para a Serra de São José, café caseiro, passeio de bicicleta gratuito e Jardim de Insetos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cal: #F6F7F3;
+    --cal-2: #E8EAE3;
+    --anil: #1F4E9C;
+    --anil-escuro: #163A75;
+    --tinta: #1B2230;
+    --pedra: #5F594F;
+    --serra: #2F5D3A;
+    --serra-claro: #E2EBDF;
+    --ouro: #C9971C;
+    --serif: "Alegreya", Georgia, "Times New Roman", serif;
+    --sans: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+    --largura: 1180px;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  body {
+    margin: 0;
+    background: var(--cal);
+    color: var(--tinta);
+    font-family: var(--serif);
+    font-size: 1.1875rem;
+    line-height: 1.62;
+  }
+
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: var(--anil); }
+  :focus-visible { outline: 3px solid var(--ouro); outline-offset: 3px; }
+
+  .pular {
+    position: absolute; left: -999px; top: 0;
+    background: #fff; padding: .6rem 1rem; z-index: 20;
+    font-family: var(--sans);
+  }
+  .pular:focus { left: 1rem; top: 1rem; }
+
+  .wrap { max-width: var(--largura); margin: 0 auto; padding: 0 1.5rem; }
+
+  /* Topo */
+  .topo {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--cal);
+    border-bottom: 1px solid var(--cal-2);
+  }
+  .topo .wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 1.5rem; min-height: 4.25rem;
+  }
+  .marca {
+    display: flex; align-items: center; gap: .65rem;
+    font-weight: 800; font-size: 1.35rem; line-height: 1;
+    color: var(--tinta); text-decoration: none;
+  }
+  .marca svg { flex: none; }
+  .menu { display: flex; gap: 1.5rem; font-family: var(--sans); font-size: 1.02rem; }
+  .menu a { color: var(--tinta); text-decoration: none; }
+  .menu a:hover { color: var(--anil); text-decoration: underline; text-underline-offset: 5px; }
+  .topo-acoes { display: flex; align-items: center; gap: .9rem; }
+
+  .idiomas { display: flex; border: 1.5px solid var(--anil); border-radius: 3px; overflow: hidden; }
+  .idiomas button {
+    font-family: var(--sans); font-weight: 700; font-size: .92rem; line-height: 1;
+    padding: .5rem .6rem; min-width: 2.6rem;
+    border: 0; background: transparent; color: var(--anil); cursor: pointer;
+  }
+  .idiomas button + button { border-left: 1.5px solid var(--anil); }
+  .idiomas button:hover { background: var(--cal-2); }
+  .idiomas button[aria-pressed="true"] { background: var(--anil); color: #fff; }
+
+  .botao {
+    display: inline-block;
+    font-family: var(--sans); font-weight: 700; font-size: 1.02rem; line-height: 1.2;
+    padding: .75rem 1.25rem;
+    border: 2px solid var(--anil); border-radius: 3px;
+    background: var(--anil); color: #fff;
+    text-decoration: none; cursor: pointer;
+  }
+  .botao:hover { background: var(--anil-escuro); border-color: var(--anil-escuro); }
+  .botao.vazado { background: transparent; color: var(--anil); }
+  .botao.vazado:hover { background: var(--anil); color: #fff; }
+
+  /* Janelas: moldura azul como as janelas coloniais */
+  .janela { margin: 0; padding: 12px; background: var(--anil); }
+  .janela img {
+    width: 100%;
+    outline: 2px solid rgba(246, 247, 243, .8);
+    outline-offset: -10px;
+  }
+  .janela figcaption {
+    padding: .55rem .15rem 0;
+    font-family: var(--sans); font-size: .92rem; line-height: 1.35;
+    color: #fff;
+  }
+
+  /* Abertura */
+  .abertura {
+    padding-top: 3.5rem;
+    border-bottom: 22px solid var(--anil);
+  }
+  .abertura .wrap {
+    display: grid; grid-template-columns: 5fr 7fr;
+    gap: 3rem; align-items: end;
+  }
+  .abertura-texto { padding-bottom: 4rem; }
+  .local { margin: 0 0 1rem; font-family: var(--sans); font-size: 1.08rem; color: var(--pedra); }
+  h1 {
+    margin: 0 0 1.4rem;
+    font-size: clamp(2.7rem, 5.4vw, 4.6rem); line-height: 1.02;
+    font-weight: 800; letter-spacing: -.012em;
+  }
+  .chamada { margin: 0 0 2rem; font-size: 1.28rem; max-width: 34ch; }
+  .acoes { display: flex; flex-wrap: wrap; gap: .8rem; }
+  .janela.arco { padding-bottom: 0; border-radius: 50% 50% 0 0 / 16% 16% 0 0; }
+  .janela.arco img {
+    aspect-ratio: 4 / 3.3; object-fit: cover;
+    border-radius: 50% 50% 0 0 / 15% 15% 0 0;
+  }
+
+  /* Seções */
+  .secao { padding: 5.5rem 0; }
+  h2 {
+    margin: 0 0 1.25rem;
+    font-size: clamp(2rem, 3.5vw, 2.85rem); line-height: 1.1;
+    font-weight: 800;
+  }
+  h3 { margin: 0 0 .5rem; font-size: 1.5rem; line-height: 1.2; font-weight: 700; }
+  p { margin: 0 0 1rem; max-width: 62ch; }
+
+  /* História */
+  .historia .wrap { display: grid; grid-template-columns: 4fr 8fr; gap: 3rem; }
+  .frase-sonho {
+    margin: 1.75rem 0 1rem; padding-left: 1.25rem;
+    border-left: 6px solid var(--anil);
+    font-size: clamp(1.6rem, 2.7vw, 2.15rem); line-height: 1.25; font-style: italic;
+    color: var(--anil);
+  }
+  .assinatura { font-family: var(--sans); color: var(--pedra); }
+
+  /* Lugar */
+  .lugar { background: #fff; }
+  .lugar .wrap { display: grid; grid-template-columns: 6fr 6fr; gap: 3.5rem; align-items: center; }
+  .motivos { display: grid; gap: 1.1rem; margin: 1.75rem 0 0; }
+  .motivos dt { font-family: var(--sans); font-weight: 700; font-size: 1.08rem; color: var(--serra); }
+  .motivos dd { margin: 0; max-width: 54ch; }
+
+  /* Pousada */
+  .pousada-intro { max-width: 760px; margin-bottom: 3rem; }
+  .pousada-fotos { display: grid; grid-template-columns: 7fr 5fr; gap: 2.5rem; align-items: start; }
+  .pousada-fotos .item:last-child { margin-top: 5rem; }
+  .pousada-fotos .item .janela { margin-bottom: 1.1rem; }
+
+  .diferencial {
+    display: grid; grid-template-columns: 6fr 6fr; gap: 3rem; align-items: center;
+    margin-top: 5rem; padding: 3rem;
+    background: var(--serra-claro);
+  }
+  .diferencial h3 { font-size: 1.9rem; color: var(--serra); }
+  .diferencial .bici { font-family: var(--sans); font-size: 1.08rem; }
+
+  .opinioes { margin-top: 5rem; }
+  .opinioes-lista { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 1.5rem; }
+  .opiniao { margin: 0; }
+  .opiniao blockquote {
+    margin: 0 0 .75rem; position: relative; padding-top: 2.2rem;
+    font-size: 1.45rem; line-height: 1.38; font-style: italic;
+  }
+  .opiniao blockquote::before {
+    content: "\201C"; position: absolute; top: -.6rem; left: -.2rem;
+    font-size: 4.5rem; line-height: 1; font-style: normal; color: var(--anil);
+  }
+  .opiniao figcaption { font-family: var(--sans); color: var(--pedra); }
+
+  /* Reservas */
+  .reservas { background: var(--anil); color: #fff; }
+  .reservas a { color: #fff; }
+  .reservas .wrap { display: grid; grid-template-columns: 7fr 5fr; gap: 3.5rem; align-items: start; }
+  .passos { list-style: none; counter-reset: passo; margin: 1.75rem 0 2.5rem; padding: 0; display: grid; gap: 1.25rem; }
+  .passos li { counter-increment: passo; display: grid; grid-template-columns: 2.75rem 1fr; gap: 1rem; align-items: baseline; max-width: 56ch; }
+  .passos li::before {
+    content: counter(passo);
+    display: grid; place-items: center;
+    width: 2.75rem; height: 2.75rem; border-radius: 50%;
+    background: #fff; color: var(--anil);
+    font-family: var(--sans); font-weight: 700; font-size: 1.2rem;
+  }
+  .pagamento h3 { font-size: 1.3rem; }
+  .pagamento ul { margin: 0; padding-left: 1.2rem; }
+  .pagamento li { margin-bottom: .3rem; }
+
+  .mensagem {
+    background: var(--cal); color: var(--tinta);
+    padding: 2rem; border-radius: 3px;
+    font-family: var(--sans);
+  }
+  .mensagem h3 { font-family: var(--serif); font-size: 1.55rem; }
+  .mensagem p { font-size: 1.02rem; }
+  .campo { display: grid; gap: .3rem; margin-bottom: 1rem; }
+  .campo label { font-weight: 700; font-size: 1rem; }
+  .campo input {
+    font: inherit; font-size: 1.05rem;
+    padding: .6rem .7rem;
+    border: 1.5px solid #9AA0A8; border-radius: 3px; background: #fff; color: var(--tinta);
+  }
+  .campos-datas { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .erro { min-height: 1.5rem; margin: 0 0 .75rem; color: #A3261B; font-weight: 700; font-size: 1rem; }
+  .mensagem .botao { width: 100%; }
+
+  /* Curiosidades */
+  .curiosidades .wrap { display: grid; grid-template-columns: 5fr 7fr; gap: 3.5rem; align-items: center; }
+  .lista-curiosidades { margin: 1.5rem 0 0; padding: 0; list-style: none; display: grid; gap: 1.15rem; }
+  .lista-curiosidades li { position: relative; padding-left: 1.6rem; max-width: 60ch; }
+  .lista-curiosidades li::before {
+    content: ""; position: absolute; left: 0; top: .62em;
+    width: .6rem; height: .6rem; background: var(--ouro); transform: rotate(45deg);
+  }
+
+  /* Rodapé */
+  .rodape { border-top: 22px solid var(--anil); background: var(--tinta); color: #E9ECF2; padding: 3.5rem 0 2.5rem; }
+  .rodape .wrap { display: grid; grid-template-columns: 7fr 5fr; gap: 2.5rem; }
+  .rodape h2 { color: #fff; font-size: clamp(1.8rem, 3vw, 2.4rem); }
+  .rodape a { color: #fff; }
+  .contato { font-family: var(--sans); font-size: 1.08rem; }
+  .contato p { margin-bottom: .4rem; }
+  .credito {
+    grid-column: 1 / -1;
+    margin-top: 1rem; padding-top: 1.25rem;
+    border-top: 1px solid rgba(233, 236, 242, .2);
+    font-family: var(--sans); font-size: .92rem; color: #B9C0CC; max-width: none;
+  }
+
+  @media (max-width: 1120px) {
+    .menu { display: none; }
+  }
+  @media (max-width: 900px) {
+    body { font-size: 1.125rem; }
+    .abertura { padding-top: 2.25rem; }
+    .abertura .wrap,
+    .historia .wrap,
+    .lugar .wrap,
+    .pousada-fotos,
+    .diferencial,
+    .opinioes-lista,
+    .reservas .wrap,
+    .curiosidades .wrap,
+    .rodape .wrap { grid-template-columns: 1fr; }
+    .abertura .wrap { gap: 0; }
+    .abertura-texto { padding-bottom: 2.5rem; }
+    .secao { padding: 4rem 0; }
+    .historia .wrap { gap: 0; }
+    .pousada-fotos .item:last-child { margin-top: 0; }
+    .diferencial { padding: 1.5rem; gap: 1.75rem; }
+    .opinioes-lista { gap: 2rem; }
+  }
+  @media (max-width: 600px) {
+    .topo .wrap { gap: .75rem; }
+    .topo-acoes .botao { display: none; }
+    .marca { font-size: 1.12rem; }
+  }
+  @media (max-width: 480px) {
+    .campos-datas { grid-template-columns: 1fr; gap: 0; }
+    .mensagem { padding: 1.4rem; }
+    .idiomas button { min-width: 2.3rem; padding: .45rem .4rem; }
+  }
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo" data-i18n="pular">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#">
+      <svg width="26" height="32" viewBox="0 0 28 32" aria-hidden="true">
+        <path d="M2 31V12C2 5.4 7.4 1 14 1s12 4.4 12 11v19z" fill="#1F4E9C"/>
+        <path d="M14 6v22M6 16h16" stroke="#F6F7F3" stroke-width="2"/>
+      </svg>
+      Pousada Sonho Mineiro
+    </a>
+    <nav class="menu" aria-label="Seções" data-i18n-aria="nav">
+      <a href="#historia" data-i18n="nav.historia">Nossa história</a>
+      <a href="#lugar">Tiradentes</a>
+      <a href="#pousada" data-i18n="nav.pousada">A pousada</a>
+      <a href="#reservas" data-i18n="nav.reservas">Reservas</a>
+      <a href="#curiosidades" data-i18n="nav.curiosidades">Curiosidades</a>
+    </nav>
+    <div class="topo-acoes">
+      <div class="idiomas" role="group" aria-label="Idioma" data-i18n-aria="idioma">
+        <button type="button" data-lang="pt" lang="pt-BR" title="Português" aria-pressed="true">PT</button>
+        <button type="button" data-lang="es" lang="es" title="Español" aria-pressed="false">ES</button>
+        <button type="button" data-lang="en" lang="en" title="English" aria-pressed="false">EN</button>
+      </div>
+      <a class="botao" href="#reservas" data-i18n="topo.reservar">Reservar</a>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="abertura" aria-labelledby="titulo">
+    <div class="wrap">
+      <div class="abertura-texto">
+        <p class="local">Tiradentes, Minas Gerais</p>
+        <h1 id="titulo" data-i18n="h1">O nosso sonho tem janelas azuis</h1>
+        <p class="chamada" data-i18n="chamada">Oito quartos numa casa colonial, café caseiro e a Serra de São José na janela. Seja bem-vindo à Pousada Sonho Mineiro.</p>
+        <div class="acoes">
+          <a class="botao" href="#reservas" data-i18n="btn.reserva">Fazer uma reserva</a>
+          <a class="botao vazado" href="#pousada" data-i18n="btn.conhecer">Conhecer a pousada</a>
+        </div>
+      </div>
+      <figure class="janela arco">
+        <img src="img/pousada-fachada.jpg" width="1024" height="576" data-i18n-alt="alt.fachada"
+             alt="Fachada da pousada: casa branca com janelas e porta azuis, flores rosa e rua de pedra, com a serra ao fundo.">
+      </figure>
+    </div>
+  </section>
+
+  <section class="secao historia" id="historia" aria-labelledby="t-historia">
+    <div class="wrap">
+      <h2 id="t-historia" data-i18n="historia.h2">Como realizamos o sonho</h2>
+      <div>
+        <p data-i18n="historia.p1">Eu e o meu sócio, Angel, sempre sonhamos em morar numa cidade pequena, com ruas de pedra, montanhas e tempo para viver devagar. Durante anos trabalhamos muito, guardamos dinheiro e fizemos muitas contas.</p>
+        <p data-i18n="historia.p2">Quando encontramos a casa certa, decidimos:</p>
+        <p class="frase-sonho" data-i18n="historia.frase">“Vamos transformar esse sonho em uma pousada!”</p>
+        <p data-i18n="historia.p3">Hoje ela é a nossa casa e o nosso trabalho.</p>
+        <p class="assinatura" data-i18n="historia.assinatura">Jazid e Angel, donos da pousada</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao lugar" id="lugar" aria-labelledby="t-lugar">
+    <div class="wrap">
+      <figure class="janela">
+        <img src="img/pousada-serra.jpg" width="1024" height="768" loading="lazy" data-i18n-alt="alt.serra"
+             alt="Trilha na Serra de São José com uma cachoeira pequena e uma bicicleta no caminho.">
+        <figcaption data-i18n="lugar.legenda">Trilha e cachoeira na Serra de São José</figcaption>
+      </figure>
+      <div>
+        <h2 id="t-lugar" data-i18n="lugar.h2">Por que escolhemos Tiradentes</h2>
+        <p data-i18n="lugar.p">Tiradentes é uma cidade do interior de Minas Gerais, com arquitetura colonial, igrejas antigas e casas coloridas.</p>
+        <dl class="motivos">
+          <div>
+            <dt data-i18n="lugar.clima">Clima</dt>
+            <dd data-i18n="lugar.clima.dd">No verão faz calor de dia e a noite é fresca. No inverno (junho e julho) faz frio de verdade.</dd>
+          </div>
+          <div>
+            <dt data-i18n="lugar.atividades">Atividades</dt>
+            <dd data-i18n="lugar.atividades.dd">Caminhadas na Serra de São José, cachoeiras da região, passeio de bicicleta pelas ruas de pedra e visitas aos museus.</dd>
+          </div>
+          <div>
+            <dt data-i18n="lugar.ambiente">Ambiente</dt>
+            <dd data-i18n="lugar.ambiente.dd">A cidade é tranquila. Aqui se ouve o silêncio, e não o trânsito.</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao pousada" id="pousada" aria-labelledby="t-pousada">
+    <div class="wrap">
+      <div class="pousada-intro">
+        <h2 id="t-pousada" data-i18n="pousada.h2">As qualidades da nossa pousada</h2>
+        <p data-i18n="pousada.p">A Pousada Sonho Mineiro tem 8 quartos com vista para a serra. Cada quarto tem uma decoração diferente, feita com objetos antigos da região.</p>
+      </div>
+
+      <div class="pousada-fotos">
+        <div class="item">
+          <figure class="janela">
+            <img src="img/pousada-quarto.jpg" width="1024" height="768" loading="lazy" data-i18n-alt="alt.quarto"
+                 alt="Quarto com cama de casal, colcha de retalhos, móveis antigos de madeira e janela azul aberta para as montanhas.">
+          </figure>
+          <h3 data-i18n="quartos.h3">Quartos com vista para a serra</h3>
+          <p data-i18n="quartos.p">Móveis antigos, colcha feita à mão e silêncio para dormir bem.</p>
+        </div>
+        <div class="item">
+          <figure class="janela">
+            <img src="img/pousada-cafe.jpg" width="1024" height="768" loading="lazy" data-i18n-alt="alt.cafe"
+                 alt="Mesa de café da manhã com pão de queijo, doce de leite, queijo minas, frutas e café coado.">
+          </figure>
+          <h3 data-i18n="cafe.h3">Café da manhã caseiro</h3>
+          <p data-i18n="cafe.p">Pão de queijo, doce de leite e café fresquinho todas as manhãs.</p>
+        </div>
+      </div>
+
+      <div class="diferencial">
+        <div>
+          <h3 data-i18n="dif.h3">O que nos diferencia</h3>
+          <p data-i18n="dif.p">Temos um pequeno Jardim de Insetos, com formigas em tubos de observação e borboletas que aparecem no jardim. Os hóspedes podem aprender como vivem os insetos da região.</p>
+          <p class="bici" data-i18n="dif.bici">E no primeiro dia, o passeio de bicicleta pela cidade é gratuito.</p>
+        </div>
+        <figure class="janela">
+          <img src="img/pousada-insetos.jpg" width="1024" height="768" loading="lazy" data-i18n-alt="alt.insetos"
+               alt="Jardim de Insetos: tubos de observação com formigas, uma lupa e borboletas azul e laranja nas flores.">
+          <figcaption data-i18n="dif.legenda">Jardim de Insetos da pousada</figcaption>
+        </figure>
+      </div>
+
+      <div class="opinioes">
+        <h3 data-i18n="opinioes.h3">Opiniões dos primeiros clientes</h3>
+        <div class="opinioes-lista">
+          <figure class="opiniao">
+            <blockquote data-i18n="opiniao1">Acordei com cheiro de café e pão quentinho. Quarto lindo e silencioso!</blockquote>
+            <figcaption data-i18n="opiniao1.autor">Mariana, de Belo Horizonte</figcaption>
+          </figure>
+          <figure class="opiniao">
+            <blockquote data-i18n="opiniao2">Os donos são muito atenciosos. Recomendo a caminhada até a serra.</blockquote>
+            <figcaption data-i18n="opiniao2.autor">Rafael, de Curitiba</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao reservas" id="reservas" aria-labelledby="t-reservas">
+    <div class="wrap">
+      <div>
+        <h2 id="t-reservas" data-i18n="reservas.h2">Como fazer a reserva</h2>
+        <ol class="passos">
+          <li><span data-i18n="passo1">Envie uma mensagem pelo WhatsApp <strong>78564510</strong> com a data de entrada, a data de saída e o número de pessoas.</span></li>
+          <li><span data-i18n="passo2">Para confirmar a reserva, pague um sinal de <strong>30%</strong> do valor.</span></li>
+          <li><span data-i18n="passo3">Pague o restante na chegada.</span></li>
+        </ol>
+        <div class="pagamento">
+          <h3 data-i18n="pagamento.h3">Formas de pagamento</h3>
+          <ul>
+            <li>Pix</li>
+            <li data-i18n="pagamento.cartao">Cartão de crédito em até 3 vezes sem juros</li>
+            <li data-i18n="pagamento.dinheiro">Dinheiro</li>
+          </ul>
+        </div>
+      </div>
+
+      <form class="mensagem" id="form-reserva" novalidate>
+        <h3 data-i18n="form.h3">Monte a sua mensagem</h3>
+        <p data-i18n="form.p">Preencha os dados e a mensagem abre pronta no WhatsApp.</p>
+        <div class="campos-datas">
+          <div class="campo">
+            <label for="entrada" data-i18n="form.entrada">Data de entrada</label>
+            <input type="date" id="entrada" name="entrada" required>
+          </div>
+          <div class="campo">
+            <label for="saida" data-i18n="form.saida">Data de saída</label>
+            <input type="date" id="saida" name="saida" required>
+          </div>
+        </div>
+        <div class="campo">
+          <label for="pessoas" data-i18n="form.pessoas">Número de pessoas</label>
+          <input type="number" id="pessoas" name="pessoas" min="1" max="16" value="2" required>
+        </div>
+        <p class="erro" id="erro" role="alert"></p>
+        <button class="botao" type="submit" data-i18n="form.enviar">Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="secao curiosidades" id="curiosidades" aria-labelledby="t-curiosidades">
+    <div class="wrap">
+      <figure class="janela">
+        <img src="img/pousada-mariafumaca.jpg" width="1024" height="768" loading="lazy" data-i18n-alt="alt.trem"
+             alt="Maria-fumaça: locomotiva a vapor preta puxando vagões amarelos entre montanhas verdes.">
+        <figcaption data-i18n="curiosidades.legenda">A Maria-fumaça entre Tiradentes e São João del-Rei</figcaption>
+      </figure>
+      <div>
+        <h2 id="t-curiosidades" data-i18n="curiosidades.h2">Curiosidades</h2>
+        <ul class="lista-curiosidades">
+          <li data-i18n="cur1">A cidade recebe o nome do herói da Inconfidência Mineira, Tiradentes (Joaquim José da Silva Xavier).</li>
+          <li data-i18n="cur2">Entre Tiradentes e São João del-Rei você pode fazer o passeio de Maria-fumaça, um trem antigo.</li>
+          <li data-i18n="cur3">Em julho acontece o Festival Gastronômico de Tiradentes: é a melhor época para comer bem.</li>
+          <li data-i18n="cur4">Eu amo os insetos desde criança. Por isso, no Jardim de Insetos, tenho um sonho: ensinar as crianças a observar formigas e borboletas sem medo.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div>
+      <h2 data-i18n="rodape.h2">Venha conhecer o nosso sonho!</h2>
+      <p data-i18n="rodape.p">A gente espera você na Pousada Sonho Mineiro.</p>
+    </div>
+    <div class="contato">
+      <p>WhatsApp: <a href="https://wa.me/59178564510">78564510</a></p>
+      <p data-i18n="rodape.local">Tiradentes, Minas Gerais, Brasil</p>
+    </div>
+    <p class="credito" data-i18n="credito">Página criada por Jazid Andrey Ovando Durán para a Tarefa 4 (Unidade 4, Básico 1) de Idioma Português 1, UCB Sede Santa Cruz, 2026. Imagens ilustrativas criadas com inteligência artificial.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var TRADUCOES = {
+      es: {
+        "pular": "Saltar al contenido",
+        "nav": "Secciones",
+        "idioma": "Idioma",
+        "nav.historia": "Nuestra historia",
+        "nav.pousada": "La posada",
+        "nav.reservas": "Reservas",
+        "nav.curiosidades": "Curiosidades",
+        "topo.reservar": "Reservar",
+        "h1": "Nuestro sueño tiene ventanas azules",
+        "chamada": "Ocho habitaciones en una casa colonial, desayuno casero y la Sierra de São José en la ventana. Bienvenido a la Pousada Sonho Mineiro.",
+        "btn.reserva": "Hacer una reserva",
+        "btn.conhecer": "Conocer la posada",
+        "alt.fachada": "Fachada de la posada: casa blanca con ventanas y puerta azules, flores rosadas y calle de piedra, con la sierra al fondo.",
+        "historia.h2": "Cómo hicimos realidad el sueño",
+        "historia.p1": "Mi socio, Angel, y yo siempre soñamos con vivir en una ciudad pequeña, con calles de piedra, montañas y tiempo para vivir sin prisa. Durante años trabajamos mucho, ahorramos dinero e hicimos muchas cuentas.",
+        "historia.p2": "Cuando encontramos la casa indicada, decidimos:",
+        "historia.frase": "“¡Vamos a convertir este sueño en una posada!”",
+        "historia.p3": "Hoy es nuestra casa y nuestro trabajo.",
+        "historia.assinatura": "Jazid y Angel, dueños de la posada",
+        "alt.serra": "Sendero en la Sierra de São José con una pequeña cascada y una bicicleta en el camino.",
+        "lugar.legenda": "Sendero y cascada en la Sierra de São José",
+        "lugar.h2": "Por qué elegimos Tiradentes",
+        "lugar.p": "Tiradentes es una ciudad del interior de Minas Gerais, con arquitectura colonial, iglesias antiguas y casas de colores.",
+        "lugar.clima": "Clima",
+        "lugar.clima.dd": "En verano hace calor de día y la noche es fresca. En invierno (junio y julio) hace frío de verdad.",
+        "lugar.atividades": "Actividades",
+        "lugar.atividades.dd": "Caminatas en la Sierra de São José, cascadas de la región, paseos en bicicleta por las calles de piedra y visitas a los museos.",
+        "lugar.ambiente": "Ambiente",
+        "lugar.ambiente.dd": "La ciudad es tranquila. Aquí se escucha el silencio, y no el tráfico.",
+        "pousada.h2": "Las cualidades de nuestra posada",
+        "pousada.p": "La Pousada Sonho Mineiro tiene 8 habitaciones con vista a la sierra. Cada habitación tiene una decoración diferente, hecha con objetos antiguos de la región.",
+        "alt.quarto": "Habitación con cama matrimonial, colcha de retazos, muebles antiguos de madera y una ventana azul abierta hacia las montañas.",
+        "quartos.h3": "Habitaciones con vista a la sierra",
+        "quartos.p": "Muebles antiguos, colcha hecha a mano y silencio para dormir bien.",
+        "alt.cafe": "Mesa de desayuno con pan de queso, dulce de leche, queso minas, frutas y café colado.",
+        "cafe.h3": "Desayuno casero",
+        "cafe.p": "Pan de queso, dulce de leche y café recién hecho todas las mañanas.",
+        "dif.h3": "Lo que nos diferencia",
+        "dif.p": "Tenemos un pequeño Jardín de Insectos, con hormigas en tubos de observación y mariposas que aparecen en el jardín. Los huéspedes pueden aprender cómo viven los insectos de la región.",
+        "dif.bici": "Y el primer día, el paseo en bicicleta por la ciudad es gratis.",
+        "alt.insetos": "Jardín de Insectos: tubos de observación con hormigas, una lupa y mariposas azul y naranja en las flores.",
+        "dif.legenda": "Jardín de Insectos de la posada",
+        "opinioes.h3": "Opiniones de los primeros clientes",
+        "opiniao1": "Desperté con olor a café y pan calientito. ¡Habitación linda y silenciosa!",
+        "opiniao1.autor": "Mariana, de Belo Horizonte",
+        "opiniao2": "Los dueños son muy atentos. Recomiendo la caminata hasta la sierra.",
+        "opiniao2.autor": "Rafael, de Curitiba",
+        "reservas.h2": "Cómo hacer la reserva",
+        "passo1": "Envía un mensaje por WhatsApp al <strong>78564510</strong> con la fecha de entrada, la fecha de salida y el número de personas.",
+        "passo2": "Para confirmar la reserva, paga una seña del <strong>30%</strong> del valor.",
+        "passo3": "Paga el resto al llegar.",
+        "pagamento.h3": "Formas de pago",
+        "pagamento.cartao": "Tarjeta de crédito hasta en 3 cuotas sin intereses",
+        "pagamento.dinheiro": "Efectivo",
+        "form.h3": "Arma tu mensaje",
+        "form.p": "Completa los datos y el mensaje se abre listo en WhatsApp.",
+        "form.entrada": "Fecha de entrada",
+        "form.saida": "Fecha de salida",
+        "form.pessoas": "Número de personas",
+        "form.enviar": "Enviar por WhatsApp",
+        "alt.trem": "Maria-fumaça: locomotora a vapor negra que arrastra vagones amarillos entre montañas verdes.",
+        "curiosidades.legenda": "La Maria-fumaça entre Tiradentes y São João del-Rei",
+        "curiosidades.h2": "Curiosidades",
+        "cur1": "La ciudad lleva el nombre del héroe de la Inconfidência Mineira, Tiradentes (Joaquim José da Silva Xavier).",
+        "cur2": "Entre Tiradentes y São João del-Rei puedes hacer el paseo en la Maria-fumaça, un tren antiguo.",
+        "cur3": "En julio se realiza el Festival Gastronómico de Tiradentes: es la mejor época para comer bien.",
+        "cur4": "Amo los insectos desde niño. Por eso, en el Jardín de Insectos, tengo un sueño: enseñar a los niños a observar hormigas y mariposas sin miedo.",
+        "rodape.h2": "¡Ven a conocer nuestro sueño!",
+        "rodape.p": "Te esperamos en la Pousada Sonho Mineiro.",
+        "rodape.local": "Tiradentes, Minas Gerais, Brasil",
+        "credito": "Página creada por Jazid Andrey Ovando Durán para la Tarefa 4 (Unidad 4, Básico 1) de Idioma Portugués 1, UCB Sede Santa Cruz, 2026. Imágenes ilustrativas creadas con inteligencia artificial."
+      },
+      en: {
+        "pular": "Skip to content",
+        "nav": "Sections",
+        "idioma": "Language",
+        "nav.historia": "Our story",
+        "nav.pousada": "The guesthouse",
+        "nav.reservas": "Bookings",
+        "nav.curiosidades": "Fun facts",
+        "topo.reservar": "Book now",
+        "h1": "Our dream has blue windows",
+        "chamada": "Eight rooms in a colonial house, homemade breakfast and the São José mountains outside your window. Welcome to Pousada Sonho Mineiro.",
+        "btn.reserva": "Make a booking",
+        "btn.conhecer": "See the guesthouse",
+        "alt.fachada": "Front of the guesthouse: a white house with blue windows and door, pink flowers and a cobblestone street, with mountains behind.",
+        "historia.h2": "How we made our dream come true",
+        "historia.p1": "My partner Angel and I always dreamed of living in a small town, with stone streets, mountains and time to live slowly. For years we worked hard, saved money and did a lot of math.",
+        "historia.p2": "When we found the right house, we decided:",
+        "historia.frase": "“Let’s turn this dream into a guesthouse!”",
+        "historia.p3": "Today it is our home and our work.",
+        "historia.assinatura": "Jazid and Angel, owners of the guesthouse",
+        "alt.serra": "Trail in the Serra de São José with a small waterfall and a bicycle on the path.",
+        "lugar.legenda": "Trail and waterfall in the Serra de São José",
+        "lugar.h2": "Why we chose Tiradentes",
+        "lugar.p": "Tiradentes is a small inland town in Minas Gerais, with colonial architecture, old churches and colorful houses.",
+        "lugar.clima": "Weather",
+        "lugar.clima.dd": "In summer the days are hot and the nights are cool. In winter (June and July) it gets really cold.",
+        "lugar.atividades": "Things to do",
+        "lugar.atividades.dd": "Hiking in the Serra de São José, waterfalls nearby, bike rides on the stone streets and visits to the museums.",
+        "lugar.ambiente": "Atmosphere",
+        "lugar.ambiente.dd": "The town is peaceful. Here you hear the silence, not the traffic.",
+        "pousada.h2": "What makes our guesthouse special",
+        "pousada.p": "Pousada Sonho Mineiro has 8 rooms with mountain views. Each room is decorated differently, with antique objects from the region.",
+        "alt.quarto": "Bedroom with a double bed, patchwork quilt, antique wooden furniture and an open blue window facing the mountains.",
+        "quartos.h3": "Rooms with mountain views",
+        "quartos.p": "Antique furniture, handmade quilts and quiet nights for a good sleep.",
+        "alt.cafe": "Breakfast table with cheese bread, dulce de leche, Minas cheese, fruit and filtered coffee.",
+        "cafe.h3": "Homemade breakfast",
+        "cafe.p": "Pão de queijo (cheese bread), dulce de leche and fresh coffee every morning.",
+        "dif.h3": "What makes us different",
+        "dif.p": "We have a small Insect Garden, with ants in observation tubes and butterflies that visit the garden. Guests can learn how the local insects live.",
+        "dif.bici": "And on your first day, the bike tour around town is free.",
+        "alt.insetos": "Insect Garden: observation tubes with ants, a magnifying glass and blue and orange butterflies on the flowers.",
+        "dif.legenda": "The guesthouse’s Insect Garden",
+        "opinioes.h3": "What our first guests say",
+        "opiniao1": "I woke up to the smell of coffee and warm bread. Lovely, quiet room!",
+        "opiniao1.autor": "Mariana, from Belo Horizonte",
+        "opiniao2": "The owners are very attentive. I recommend the hike up to the mountains.",
+        "opiniao2.autor": "Rafael, from Curitiba",
+        "reservas.h2": "How to book",
+        "passo1": "Send a WhatsApp message to <strong>78564510</strong> with your check-in date, check-out date and number of guests.",
+        "passo2": "To confirm your booking, pay a <strong>30%</strong> deposit.",
+        "passo3": "Pay the rest when you arrive.",
+        "pagamento.h3": "Payment methods",
+        "pagamento.cartao": "Credit card in up to 3 interest-free installments",
+        "pagamento.dinheiro": "Cash",
+        "form.h3": "Write your message",
+        "form.p": "Fill in the details and the message opens ready in WhatsApp.",
+        "form.entrada": "Check-in date",
+        "form.saida": "Check-out date",
+        "form.pessoas": "Number of guests",
+        "form.enviar": "Send on WhatsApp",
+        "alt.trem": "Maria-fumaça: a black steam locomotive pulling yellow carriages through green hills.",
+        "curiosidades.legenda": "The Maria-fumaça steam train between Tiradentes and São João del-Rei",
+        "curiosidades.h2": "Fun facts",
+        "cur1": "The town is named after the hero of the Inconfidência Mineira, Tiradentes (Joaquim José da Silva Xavier).",
+        "cur2": "Between Tiradentes and São João del-Rei you can ride the Maria-fumaça, an old steam train.",
+        "cur3": "Every July, Tiradentes hosts its Food Festival: the best time of year to eat well.",
+        "cur4": "I have loved insects since I was a child. That’s why, in the Insect Garden, I have a dream: to teach children to watch ants and butterflies without fear.",
+        "rodape.h2": "Come and see our dream!",
+        "rodape.p": "We’re waiting for you at Pousada Sonho Mineiro.",
+        "rodape.local": "Tiradentes, Minas Gerais, Brazil",
+        "credito": "Page created by Jazid Andrey Ovando Durán for Tarefa 4 (Unit 4, Básico 1) of Portuguese Language 1, UCB Santa Cruz campus, 2026. Illustrative images created with artificial intelligence."
+      }
+    };
+
+    var MENSAGENS = {
+      pt: {
+        faltaData: "Escolha a data de entrada e a data de saída.",
+        ordem: "A data de saída precisa ser depois da data de entrada.",
+        pessoas: "Informe o número de pessoas.",
+        whats: ["Olá! Quero fazer uma reserva na Pousada Sonho Mineiro.", "Entrada", "Saída", "Pessoas"]
+      },
+      es: {
+        faltaData: "Elige la fecha de entrada y la fecha de salida.",
+        ordem: "La fecha de salida tiene que ser después de la fecha de entrada.",
+        pessoas: "Indica el número de personas.",
+        whats: ["¡Hola! Quiero hacer una reserva en la Pousada Sonho Mineiro.", "Entrada", "Salida", "Personas"]
+      },
+      en: {
+        faltaData: "Choose your check-in and check-out dates.",
+        ordem: "The check-out date must be after the check-in date.",
+        pessoas: "Enter the number of guests.",
+        whats: ["Hi! I’d like to book a stay at Pousada Sonho Mineiro.", "Check-in", "Check-out", "Guests"]
+      }
+    };
+
+    var LANG_HTML = { pt: "pt-BR", es: "es", en: "en" };
+    var idiomaAtual = "pt";
+
+    var textos = Array.prototype.slice.call(document.querySelectorAll("[data-i18n]"));
+    var alts = Array.prototype.slice.call(document.querySelectorAll("[data-i18n-alt]"));
+    var arias = Array.prototype.slice.call(document.querySelectorAll("[data-i18n-aria]"));
+    var botoesIdioma = Array.prototype.slice.call(document.querySelectorAll(".idiomas button"));
+
+    textos.forEach(function (el) { el.dataset.pt = el.innerHTML; });
+    alts.forEach(function (el) { el.dataset.pt = el.getAttribute("alt"); });
+    arias.forEach(function (el) { el.dataset.pt = el.getAttribute("aria-label"); });
+
+    function traduzir(chave, original) {
+      if (idiomaAtual === "pt") return original;
+      var t = TRADUCOES[idiomaAtual][chave];
+      return t === undefined ? original : t;
+    }
+
+    function aplicarIdioma(lang) {
+      idiomaAtual = lang;
+      document.documentElement.lang = LANG_HTML[lang];
+      textos.forEach(function (el) { el.innerHTML = traduzir(el.dataset.i18n, el.dataset.pt); });
+      alts.forEach(function (el) { el.setAttribute("alt", traduzir(el.dataset.i18nAlt, el.dataset.pt)); });
+      arias.forEach(function (el) { el.setAttribute("aria-label", traduzir(el.dataset.i18nAria, el.dataset.pt)); });
+      botoesIdioma.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === lang)); });
+      erro.textContent = "";
+    }
+
+    botoesIdioma.forEach(function (b) {
+      b.addEventListener("click", function () { aplicarIdioma(b.dataset.lang); });
+    });
+
+    var form = document.getElementById("form-reserva");
+    var erro = document.getElementById("erro");
+    var entrada = document.getElementById("entrada");
+    var saida = document.getElementById("saida");
+    var pessoas = document.getElementById("pessoas");
+
+    function formatar(iso) {
+      var p = iso.split("-");
+      return p[2] + "/" + p[1] + "/" + p[0];
+    }
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var m = MENSAGENS[idiomaAtual];
+      erro.textContent = "";
+
+      if (!entrada.value || !saida.value) {
+        erro.textContent = m.faltaData;
+        (entrada.value ? saida : entrada).focus();
+        return;
+      }
+      if (saida.value <= entrada.value) {
+        erro.textContent = m.ordem;
+        saida.focus();
+        return;
+      }
+      var n = parseInt(pessoas.value, 10);
+      if (!n || n < 1) {
+        erro.textContent = m.pessoas;
+        pessoas.focus();
+        return;
+      }
+
+      var texto = m.whats[0] + "\n" +
+        m.whats[1] + ": " + formatar(entrada.value) + "\n" +
+        m.whats[2] + ": " + formatar(saida.value) + "\n" +
+        m.whats[3] + ": " + n;
+      window.open("https://wa.me/59178564510?text=" + encodeURIComponent(texto), "_blank", "noopener");
+    });
+  })();
+</script>
+</body>
+</html>
