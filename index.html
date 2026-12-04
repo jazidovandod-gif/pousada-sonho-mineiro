@@ -238,23 +238,27 @@
   .dia:disabled { color: #C4C8D0; cursor: default; }
   .dia.lotado { color: #A8ADB6; text-decoration: line-through; }
   .dia .ponto {
-    position: absolute; left: 50%; bottom: 3px; transform: translateX(-50%);
-    width: 5px; height: 5px; border-radius: 50%;
+    position: absolute; left: 50%; bottom: 2px;
+    width: 8px; height: 6px;
+    border-radius: 0 80% 0 80%;
+    background: #2E6B3A;
+    transform: translateX(-50%) rotate(-32deg);
   }
-  .dia .ponto.ok { background: var(--serra); }
-  .dia .ponto.pouco { background: var(--ouro); }
-  .dia .ponto.cheio { background: #A3261B; }
-  .dia.preview { background: #F0D8C4; }
-  .dia.meio { background: #F0D8C4; }
-  .dia.entrada, .dia.saida { background: var(--ouro); color: #fff; }
-  .dia.entrada .ponto, .dia.saida .ponto { background: #fff; }
+  .dia .ponto.ok { background: #2E6B3A; }
+  .dia .ponto.pouco { background: #C56A3A; }
+  .dia .ponto.cheio { background: #6A2E28; border-radius: 50%; transform: translateX(-50%); }
+  .dia.preview { background: #E5F0DC; }
+  .dia.meio { background: #E5F0DC; }
+  .dia.entrada, .dia.saida { background: #2E6B3A; color: #fff; }
+  .dia.entrada .ponto, .dia.saida .ponto, .dia.meio .ponto { background: #F3EEE4; }
   .legenda { display: flex; flex-wrap: wrap; gap: .45rem 1.1rem; list-style: none; margin: 1rem 0 0; padding: 0; font-family: var(--sans); font-size: .92rem; }
-  .legenda li { display: flex; align-items: center; gap: .4rem; }
-  .marca-cor { width: .7rem; height: .7rem; border-radius: 50%; }
-  .marca-cor.ok { background: var(--serra); }
-  .marca-cor.pouco { background: var(--ouro); }
-  .marca-cor.cheio { background: #A3261B; }
-  .marca-cor.estadia { background: var(--ouro); border-radius: 2px; }
+  .legenda li { display: flex; align-items: center; gap: .45rem; }
+  .marca-cor { width: .85rem; height: .62rem; border-radius: 0 80% 0 80%; transform: rotate(-32deg); }
+  .marca-cor.ok { background: #2E6B3A; }
+  .marca-cor.pouco { background: #C56A3A; }
+  .marca-cor.cheio { background: #6A2E28; border-radius: 50%; transform: none; }
+  .marca-cor.estadia { background: #2E6B3A; border-radius: 2px; transform: none; width: .7rem; height: .7rem; }
+  .lado-cal { background: #F7F3EA url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cpath d='M18 48c8-14 16-14 22-2 2 4 1 8-2 10-6 4-16 2-20-8z' fill='none' stroke='%232E6B3A' stroke-opacity='.07' stroke-width='1.2'/%3E%3Cpath d='M58 22c6 10 2 18-6 20-4 1-8-1-10-5-3-8 4-18 16-15z' fill='none' stroke='%232E6B3A' stroke-opacity='.07' stroke-width='1.2'/%3E%3C/svg%3E") ; }
 
   .mensagem {
     padding: 1.5rem 1.4rem; background: #fff;
@@ -265,8 +269,12 @@
   .mensagem p { font-size: 1.02rem; }
   .nota-preco { color: var(--pedra); font-size: .98rem; }
   .quartos-mapa { display: flex; gap: .35rem; margin: .3rem 0 .4rem; }
-  .quarto-bloco { width: 1.15rem; height: 1.55rem; border: 1.5px solid var(--anil); }
-  .quarto-bloco.ocupado { background: var(--anil); }
+  .quarto-bloco {
+    width: 1.25rem; height: .85rem;
+    border: 1.5px solid #1F3A30; border-radius: 50% 45% 50% 45%;
+    background: transparent;
+  }
+  .quarto-bloco.ocupado { background: #1F3A30; }
   .disponibilidade { min-height: 3rem; font-weight: 700; }
   .stepper { display: flex; align-items: center; gap: .7rem; margin: .3rem 0 1rem; }
   .stepper button {
@@ -473,7 +481,7 @@
         </div>
         <figure class="janela">
           <img src="img/pousada-insetos.jpg" width="1024" height="768" loading="lazy" data-i18n-alt="alt.insetos"
-               alt="Jardim de Insetos: tubos de observação com formigas, uma lupa e borboletas azul e laranja nas flores.">
+               alt="Formiga saúva carregando uma folha verde sobre pedras." style="object-fit:cover;object-position:center 100%;aspect-ratio:4/3">
           <figcaption data-i18n="dif.legenda">Jardim de Insetos da pousada</figcaption>
         </figure>
       </div>
@@ -590,7 +598,7 @@
       <p>WhatsApp: <a href="https://wa.me/59178564510">78564510</a></p>
       <p data-i18n="rodape.local">Tiradentes, Minas Gerais, Brasil</p>
     </div>
-    <p class="credito" data-i18n="credito">Página criada por Jazid Andrey Ovando Durán para a Tarefa 4 (Unidade 4, Básico 1) de Idioma Português 1, UCB Sede Santa Cruz, 2026. Fotos: centro de Tiradentes por Alex Costa Maciel (CC BY-SA 4.0); Serra de São José por Gustavo.motta (CC BY-SA 3.0); pão de queijo e café por nwerneck (CC BY 3.0), via Wikimedia Commons. O quarto, o jardim de insetos e a Maria-fumaça são imagens ilustrativas criadas com inteligência artificial.</p>
+    <p class="credito" data-i18n="credito">Página criada por Jazid Andrey Ovando Durán para a Tarefa 4 (Unidade 4, Básico 1) de Idioma Português 1, UCB Sede Santa Cruz, 2026. Fotos: centro de Tiradentes por Alex Costa Maciel (CC BY-SA 4.0); Serra de São José por Gustavo.motta (CC BY-SA 3.0); pão de queijo e café por nwerneck (CC BY 3.0); formiga cortadeira por Vanessa Salustriany (CC BY-SA 4.0), via Wikimedia Commons. O quarto e a Maria-fumaça são imagens ilustrativas criadas com inteligência artificial.</p>
   </div>
 </footer>
 
@@ -638,7 +646,7 @@
         "dif.h3": "Lo que nos diferencia",
         "dif.p": "Tenemos un pequeño Jardín de Insectos, con hormigas en tubos de observación y mariposas que aparecen en el jardín. Los huéspedes pueden aprender cómo viven los insectos de la región.",
         "dif.bici": "Y el primer día, el paseo en bicicleta por la ciudad es gratis.",
-        "alt.insetos": "Jardín de Insectos: tubos de observación con hormigas, una lupa y mariposas azul y naranja en las flores.",
+        "alt.insetos": "Hormiga cortadora de hojas cargando una hoja verde sobre piedras.",
         "dif.legenda": "Jardín de Insectos de la posada",
         "opinioes.h3": "Opiniones de los primeros clientes",
         "opiniao1": "Desperté con olor a café y pan calientito. ¡Habitación linda y silenciosa!",
@@ -677,7 +685,7 @@
         "rodape.h2": "¡Ven a conocer nuestro sueño!",
         "rodape.p": "Te esperamos en la Pousada Sonho Mineiro.",
         "rodape.local": "Tiradentes, Minas Gerais, Brasil",
-        "credito": "Página creada por Jazid Andrey Ovando Durán para la Tarefa 4 (Unidad 4, Básico 1) de Idioma Portugués 1, UCB Sede Santa Cruz, 2026. Fotos: centro de Tiradentes por Alex Costa Maciel (CC BY-SA 4.0); Sierra de São José por Gustavo.motta (CC BY-SA 3.0); pan de queso y café por nwerneck (CC BY 3.0), vía Wikimedia Commons. La habitación, el jardín de insectos y la Maria-fumaça son imágenes ilustrativas creadas con inteligencia artificial."
+        "credito": "Página creada por Jazid Andrey Ovando Durán para la Tarefa 4 (Unidad 4, Básico 1) de Idioma Portugués 1, UCB Sede Santa Cruz, 2026. Fotos: centro de Tiradentes por Alex Costa Maciel (CC BY-SA 4.0); Sierra de São José por Gustavo.motta (CC BY-SA 3.0); pan de queso y café por nwerneck (CC BY 3.0); hormiga cortadora por Vanessa Salustriany (CC BY-SA 4.0), vía Wikimedia Commons. La habitación y la Maria-fumaça son imágenes ilustrativas creadas con inteligencia artificial."
       },
       en: {
         "pular": "Skip to content",
@@ -720,7 +728,7 @@
         "dif.h3": "What makes us different",
         "dif.p": "We have a small Insect Garden, with ants in observation tubes and butterflies that visit the garden. Guests can learn how the local insects live.",
         "dif.bici": "And on your first day, the bike tour around town is free.",
-        "alt.insetos": "Insect Garden: observation tubes with ants, a magnifying glass and blue and orange butterflies on the flowers.",
+        "alt.insetos": "A leafcutter ant carrying a green leaf across stones.",
         "dif.legenda": "The guesthouse’s Insect Garden",
         "opinioes.h3": "What our first guests say",
         "opiniao1": "I woke up to the smell of coffee and warm bread. Lovely, quiet room!",
@@ -759,7 +767,7 @@
         "rodape.h2": "Come and see our dream!",
         "rodape.p": "We’re waiting for you at Pousada Sonho Mineiro.",
         "rodape.local": "Tiradentes, Minas Gerais, Brazil",
-        "credito": "Page created by Jazid Andrey Ovando Durán for Tarefa 4 (Unit 4, Básico 1) of Portuguese Language 1, UCB Santa Cruz campus, 2026. Photos: Tiradentes town center by Alex Costa Maciel (CC BY-SA 4.0); Serra de São José by Gustavo.motta (CC BY-SA 3.0); cheese bread and coffee by nwerneck (CC BY 3.0), via Wikimedia Commons. The bedroom, the insect garden and the Maria-fumaça are illustrative images created with artificial intelligence."
+        "credito": "Page created by Jazid Andrey Ovando Durán for Tarefa 4 (Unit 4, Básico 1) of Portuguese Language 1, UCB Santa Cruz campus, 2026. Photos: Tiradentes town center by Alex Costa Maciel (CC BY-SA 4.0); Serra de São José by Gustavo.motta (CC BY-SA 3.0); cheese bread and coffee by nwerneck (CC BY 3.0); leafcutter ant by Vanessa Salustriany (CC BY-SA 4.0), via Wikimedia Commons. The bedroom and the Maria-fumaça are illustrative images created with artificial intelligence."
       }
     };
 
